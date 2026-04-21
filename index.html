@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mizna Azeez - Portfolio • Web Developer</title>
+    <meta name="author" content="Mizna Azeez">
+    <meta name="keywords" content="Mizna Azeez, BCA, web developer, flutter, php, mysql, portfolio, python">
+    <meta property="og:title" content="Mizna Azeez — Portfolio">
+    <meta property="og:description" content="BCA graduate. Web dev, projects, certifications and contact.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://source.unsplash.com/1200x630/?developer,code">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&;display=swap" rel="stylesheet">
+    <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+
+    <style>
+        :root{
+            --bg-1:#071022;
+            --bg-2:#091f3d;
+            --card: #0b1220;
+            --muted: #afc0d1;
+            --accent-1: #09b5d3e1;
+            --accent-2: #7c3aed;
+            --accent-grad: linear-gradient(90deg, var(--accent-1), var(--accent-2));
+            --glass: rgba(255, 255, 255, 0.04);
+
+
+        }
+        [data-theme="light"] {
+            --bg-1: #030538ab;
+            --bg-2: #19191b;
+            --card: #ffffffa8;
+            --muted: #677589;
+            --accent-1: #0285c7b6;
+            --accent-2: #7c3aedb6;
+            color-scheme: light;
+        }
+
+        html,body{
+            height: 100%;
+            font-family: 'poppins', sans-serif;
+            background: linear-gradient(135deg, var(--bg-1), var(--bg-2));
+            color: #e6eef8;  
+            margin: 0;
+            scroll-behavior: smooth;
+        }
+        a{
+            color: var(--accent-1);
+            text-decoration: none;
+        }
+        /* a:hover{
+            text-decoration: underline;
+        } */
+        .navbar{
+            background: rgba(7, 10, 16, 0.45) !important;
+            backdrop-filter: blur(6px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+            transition: all .35s ease;
+        } 
+        .brand{
+            font-weight: 700;
+            letter-spacing: 0.2px;
+            color: var(--accent-1);
+        }
+        .custom-navbar {
+            background: rgba(15, 23, 42, 0.55) !important;
+            backdrop-filter: blur(10px);
+        }
+        .custom-navbar .brand {
+            font-size: 1.35rem;
+            background: var(--accent-grad);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+    .custom-navbar .nav-link {
+      color: #e6eef8 !important;
+      font-weight: 600;
+      margin: 0 6px;
+      transition: color .25s ease, transform .2s ease;
+    }
+
+    .custom-navbar .nav-link:hover {
+      color: var(--accent-1) !important;
+      transform: translateY(-2px);
+    }
+
+    .custom-navbar .nav-link::after {
+      content: "";
+      position: relative;
+      left: 0;
+      bottom: -6px;
+      width: 0;
+      height: 3px;
+      background: var(--accent-1);
+      border-radius: 3px;
+      transition: width .32s ease;
+    }
+
+    .custom-navbar .nav-link:hover::after {
+      width: 100%;
+    }
+
+    .custom-navbar .nav-link.active {
+      color: var(--accent-1) !important;
+    }
+
+    .navbar .dropdown-menu {
+      background: rgba(15, 23, 42, 0.95);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: 8px;
+    }
+
+    .navbar .dropdown-item:hover {
+      background: var(--accent-1);
+      color: #fff !important;
+    }
+
+        .navbar-toggler-icon {
+      filter: brightness(1.2) invert(1);
+    }
+    .navbar-toggler{
+        border: 0;
+        width: 44px;
+        height: 38px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+/* home */
+        #home{
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            text-align:center;
+            padding: 80px 16px;
+        }
+        #particles-js{
+            position: absolute;
+            inset: 0; 
+            z-index: 0;
+            width: 100%;
+            height: 100%;
+            top:0;
+            left: 0;
+        }
+        .home-inner{
+            position: relative;
+            z-index: 2;
+            max-width: 980px;
+        }
+        .hero-title{
+            font-size: clamp(28px 6vw, 48px);
+            font-weight: 700;
+            color: var(--accent-1);
+        }
+        .hero-sub{
+            font-size: 1.05rem;
+            color: var(--muted);
+            margin: 12px;
+        }
+        .btn-primary-custom{
+            background: var(--accent-grad);
+            border: none;
+            color: #fff;
+            font-weight: 700;
+            box-shadow: 0 8px 30px rgba(124, 58, 237, 0.08);
+        }
+        .btn-outline-custom{
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            color: #e6eef8;
+        }
+        
+
+
+/* about */
+       
+        .muted-sm{
+            color: #adc1cd;
+            font-size: 0.95rem;
+        }
+        .skill-name{
+            color:#fff;
+            font-weight: 500;
+            font-size: 0.9rem;
+        }
+        .skill-bar{
+            background: rgba(255, 255, 255, 0.1);
+            height: 8px;
+            border-radius: 50px;
+            margin-bottom: 10px;
+            overflow: hidden;
+        }
+        .skill-fill{
+            height: 100%;
+            background: linear-gradient(90deg, #38bdf8),#9333ea;
+            border-radius: 50px;
+            transform: translateX(-100%);
+            animation: fillskill 1s forwards ease-in-out;
+        }
+        @keyframes fillskill{
+            to{
+                transform: translateX(0);
+            }
+        }
+
+
+
+
+        /* Layout & Cards */
+       section {
+    padding: 120px 20px;              /* keep vertical padding, add horizontal for nicer card feel */
+    margin: 40px ;               /* space BETWEEN sections */
+    margin-bottom: 100px;
+    padding-top: 100px ;
+    padding-bottom: 100px ;
+    background: rgba(15, 23, 42, 0.35);  /* faint dark overlay — adjust opacity 0.25–0.45 */
+    border-radius: 16px;             /* rounded corners */
+    border: 1px solid rgba(255, 255, 255, 0.06);  /* subtle edge */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);   /* depth */
+}
+
+/* Optional: make it glassier */
+section {
+    backdrop-filter: blur(6px);
+}
+#skills .card-title {
+    color: #ffffff !important;
+}
+
+        .card {
+            background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0.01));
+            border: 1px solid rgba(255, 255, 255, 0.04);
+            border-radius: 12px;
+        }
+
+        .card .card-body p,
+        .card .card-body li {
+            color: var(--muted);
+        }
+        .card-body {
+    color: white !important;
+}
+
+        .card-title {
+            color: #ffffff;
+            font-weight: 700;
+        }
+
+        .chip {
+            display: inline-block;
+            padding: 6px 10px;
+            border-radius: 999px;
+            background: var(--glass);
+            color: var(--muted);
+            margin-right: 8px;
+            font-size: 0.85rem;
+        }
+
+        /* Projects gallery */ 
+        .project-img {
+            height: 220px;
+            object-fit: cover;
+            border-radius: 10px 10px 0 0;
+        }
+
+        .project-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+        } 
+
+        .project-tags .badge {
+            background: transparent;
+            color: #fff;
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            padding: .35rem .6rem;
+            border-radius: 999px;
+            font-weight: 600;
+        }
+
+        /* Resume embed */
+        .resume-frame {
+            width: 100%;
+            height: 520px;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.04);
+            background: #08101a;
+        }
+
+        /* Footer */
+        footer {
+            padding: 28px 0;
+            text-align: center;
+            color: var(--muted);
+            border-top: 1px solid rgba(255, 255, 255, 0.02);
+        }
+
+        /* Utility */
+        .muted-sm {
+            color: var(--muted);
+            font-size: 0.95rem;
+        }
+
+        .glow {
+            box-shadow: 0 6px 30px rgba(56, 189, 248, 0.06);
+        }
+
+        /* Accessibility focus */
+        a:focus,
+        button:focus,
+        input:focus,
+        textarea:focus {
+            outline: 3px solid rgba(56, 189, 248, 0.09);
+            outline-offset: 2px;
+        }
+
+        @media (max-width: 768px) {
+            .project-img {
+                height: 160px;
+            }
+
+            .hero-sub {
+                font-size: 1rem;
+            }
+        }
+
+        /* Glass cards (static – no hover) */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+        }
+
+        .text-gradient {
+            background: linear-gradient(90deg, #38bdf8, #9333ea);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            color: transparent;
+        }
+        
+    .glass-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.4);
+    }
+    
+
+    </style>
+</head>
+<body data-theme="dark" data-aos-easing="ease" data-aos-duration="700" data-aos-delay="0">
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top py-2 custom-navbar" id="mainNavbar">
+        <div class="container">
+            <a class="navbar-brand brand" href="#">Mizna Azeez</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">Skills</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#resume">CV</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                    <li>
+                        <button id="themeToggle" class="btn btn-sm btn-outline-light" aria-pressed="false">
+                        Light</button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home -->
+    <header id="home">
+        <div id="particles-js"></div>
+        <div class="container home-inner text-center" data-aos="fade-up">
+            <p class="chip" data-aos="zoom-in" data-aos-delay="400">Open to Work • Web Developer </p>
+            <h1 class="hero-title mb-3" >Hi — I'm <span style="color: white;">Mizna Azeez</span>
+            </h1>
+            <p class="hero-sub" ><span id="typed">Aspiring Software Developer</span> <span class="typed-cursor typed-cursor--blink" aria-hidden="true">|</span> — building clean, usable web application for real users.</p>
+            <div class="mt-4">
+                <a href="#contact" class="btn btn-primary-custom btn-lg me-3">Hire Me</a>
+                <a id="cvDownload" download class="btn btn-outline-custom btn-lg me-2" href="New_Resume.pdf">
+                    <i class="fa-solid fa-download me-2"></i>Download CV</a> 
+                    <a class="btn btn-outline-light btn-lg" href="#projects">See Projects</a>
+                    </div>
+                    <div class="mt-5 muted-sm">Email: <a href="mailto:mizna.azeeez@gmail.com">mizna.azeeez@gmail.com</a> • Phone: <span class="text-info"><a href="tel:+91 9633283353">+91 9633283353</a></span></div>
+        </div>
+    </header>
+
+    <!-- About -->
+     <section id="about" class=" position-relative" style="background: linear-gradient(135deg,#0f0c29, #302b63, #24243e);overflow: hidden;">
+        <!-- background glows -->
+         <div style="position: absolute; top: -80px; left: -50px; width: 250px;height: 250px; background: radial-gradient(#38bdf8,transparent); border-radius: 50%; filter: blur(120px);z-index: 0;"></div>
+         <div style="position: absolute;bottom: -100px;right: -60px; width: 300px; height: 300px; background: radial-gradient(#9333ea, transparent); border-radius: 50%; filter: blur(150px); z-index: 0;"></div>
+        <div class="container position-relative " data-aos="fade-up " style="z-index: 1;">
+            <div class="row gy-5 align-items-stretch d-flex">
+    
+            <!-- About me card -->
+                <div class="col-lg-6 d-flex " data-aos="fade-right">
+                    <div class="card p-5 glass-card shadow-lg border-0 flex-fill">
+                        <h2 class="card-title text-gradient fw-bold mb-4">About Me</h2>
+                        <p class="muted-sm mb-4" style="line-height: 1.6rem;">I'm <span class="text-gradient">Mizna Azeez</span>, a BCA graduate with expertise in <span class="text-gradient">Web &  Mobile App Development</span>, a strong foundation in programming and certified in Full‑Stack Development, Data Analytics & Flutter Development. I specialize in building <span class="text-gradient">HTML, CSS, BOOTSTRAP, JS, PYTHON, PHP, Dart, REACT, MYSQL</span></p>
+                        <h5 class="text-gradient mb-3">Skills</h5>
+                        <div class="mb-2">
+                            <div class="skill-name">HTML, CSS, Python, JavaScript</div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="width: 90%;"></div>
+                            </div>
+                        </div>
+                        <div class="mb-2">
+                            <div class="skill-name">Flutter and Dart</div>
+                            <div class="skill-bar">
+                            <div class="skill-fill" style="width: 85%;"></div>
+                            </div>
+                        </div>
+                        <div class="mb-2">
+                            <div class="skill-name">MySQL/API integration</div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="width: 70%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        
+
+        <!-- Highlight card -->
+         <div class="col-lg-6 d-flex " data-aos="fade-left">
+            <div class="card p-5 glass-card shadow-lg border-0 flex-fill">
+                <h2 class="card-title text-gradient mb-4">Highlights</h2>
+                <ul class="list-unstyled highlight-list">
+                    <li class="muted-sm">
+                        <i class="fa-solid fa-circle-check me-2 text-gradient highlight-list"></i>
+                        <span class="text-gradient">Final Year Project: </span><strong>Organ Donation Management System </strong> </li>
+                    <li class="muted-sm">
+                        <i class="fa-solid fa-circle-check me-2 text-gradient"></i>Scope: Blockchain‑based platform with ML facial recognition and IPFS storage for secure donor verification</li>
+                    <li class="muted-sm">
+                        <i class="fa-solid fa-circle-check me-2 text-gradient"></i>Certifications: Coursera, IBM, Google, Zoople, Academor, University of Calicut</li>
+                    <li class="muted-sm"><i class="fa-solid fa-circle-check me-2 text-gradient"></i>Tools & Platforms: VS code, Canva, GitHub, Linux (basic) </li>
+                </ul>
+                <div class="d-flex gap-3 mt-4 flex-wrap">
+                    <a href="https://www.linkedin.com/in/mizna-azeez-9724592b2?utm_source=share_via&utm_content=profile&utm_medium=member_android" class="btn btn-primary-custom"><p class="skill-name">View Linkedln</p></a>
+                    <a href="https://github.com/miznaazeez" target="_blank" class="btn btn-outline-light btn-sm"><i class="fa-brands fa-github m-1"></i>GitHub</a>
+                </div>
+            </div>
+            </div>
+        </div>
+        </div>
+     </section>
+
+     <!-- Skills -->
+      <section id="skills" class=" text-light" >
+        <div class="container" data-aos="fade-up">
+            <h2 class="text-center fw-bold mb-5">Technical Skills</h2>
+            <div class="row g-4">
+                <!-- frontend -->
+                <div class="col-md-4">
+                    <div class="card glass-card text-center shadow-lg h-100">
+                        <div class="card-body">
+                            <i class="bi bi-code-slash display-4 text-info mb-3"></i>
+                            <h5 class="fw-bold">Frontend Development</h5>
+                            <p class="small">Building responsive, interactive UI</p>
+                            <div class="progress mb-2" style="height: 8px;">
+                                <div class="progress-bar bg-info" style="width: 90%;"></div>
+                            </div>
+                        <span class="badge bg-info m-1">HTML</span>
+                        <span class="badge bg-info m-1">CSS</span>
+                        <span class="badge bg-info m-1">JavaScript</span>
+                    </div>
+                    </div>
+                </div>
+                <!-- backend -->
+                <div class="col-md-4">
+                    <div class="card glass-card text-center shadow-lg h-100">
+                        <div class="card-body">
+                            <i class="bi bi-server display-4 text-warning mb-3"></i>
+                        <h5 class="fw-bold">Backend Development</h5>
+                        <p class="small">APIs and Database Integration</p>
+                        <div class="progress mb-2" style="height: 8px;">
+                            <div class="progress-bar bg-warning" style="width: 80%;"></div>
+                        </div>
+                        <span class="badge bg-warning text-dark m-1">PHP</span>
+                        <span class="badge bg-warning text-dark m-1">SQL</span>
+                        <span class="badge bg-warning text-dark m-1">Python</span>
+                    </div>
+                    </div>
+                </div>
+                <!-- others -->
+                 <div class="col-md-4">
+                    <div class="card glass-card text-center shadow-lg h-100">
+                        <div class="card-body">
+                            <i class="bi bi-shield-lock display-4 text-success mb-3"></i>
+                            <h5 class="fw-bold">Other Skills</h5>
+                            <p class="small">Security, Tools and Version Control</p>
+                            <div class="progress mb-2" style="height: 8px;">
+                                <div class="progress-bar bg-success" style="width: 70%;"></div></div>
+                                <span class="badge bg-success m-1">Vs Code</span>
+                                <span class="badge bg-success m-1">Problem Solving</span>
+                                <span class="badge bg-success m-1">Debugging</span>
+                            </div>
+                         </div>
+                     </div>
+                 </div>
+            </div>
+      </section>
+       
+      <!-- Projects -->
+       <section id="projects">
+        <div class="container" data-aos="fade-up">
+            <h2 class="text-center mb-5 fw-bold" >My Projects</h2>
+            <div class="row g-4">
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card">
+                        <img src="https://images.pexels.com/photos/6424588/pexels-photo-6424588.jpeg" class="card-img-top project-img" alt="Project 1">
+                        <div class="card-body">
+                            <h5 class="card-title">Portfolio Website</h5>
+                            <p class="card-text">A personal portfolio website showcasing projects and enabling resume download, developed using Bootstrap and custom CSS.</p>
+                            <a href="#" class="btn btn-outline-light btn-sm">View Project</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card">
+                        <img src="https://images.pexels.com/photos/7692400/pexels-photo-7692400.jpeg" class="card-img-top project-img" alt="Project 2">
+                        <div class="card-body">
+                            <h5 class="card-title">Weather Forecast App</h5>
+                            <p class="card-text">A JavaScript weather app displaying real-time weather, 5-day forecast, city search suggestions, and interactive chart visualization.</p>
+                            <a href="https://miznaazeez.github.io/weather-app/" class="btn btn-outline-light btn-sm">View Project</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- add more projects here -->
+            </div>
+        </div>
+       </section>
+
+       <!-- resume -->
+       <section id="resume" class=" text-light">
+  <div class="container text-center" data-aos="fade-up">
+      <h2 class="mb-4 fw-bold text-gradient">My Resume</h2>
+      <p class="mb-4">Click below to preview or download my CV.</p>
+      <div class="card glass-card mx-auto shadow-lg" style="max-width: 500px;">
+        <div class="card-body text-center">
+          <h5 class="card-title fw-bold">Resume</h5>
+          <p class="mb-4">Download or view my CV</p>
+          <div class="d-flex justify-content-center gap-3">
+            <a href="New_Resume.pdf" target="_blank" class="btn btn-info px-4">
+              <i class="bi bi-eye me-2"></i> View CV
+            </a>
+            <a href="New_Resume.pdf" download class="btn btn-success px-4">
+              <i class="bi bi-download me-2"></i> Download
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+</section> 
+       <!-- contact -->
+        <section id="contact">
+            <div class="container" data-aos="fade-up">
+                <h2 class="text-center mb-4 fw-bold">Contact Me</h2>
+                <div class="row justify-content-center">
+                    <div class="col-lg-6">
+                        <div class="card p-3 ">
+                            <hr style="border-color: rgba(255, 255, 255, 0.03);">
+                            <div class="muted-sm">
+                                <p><i class="fa-solid fa-envelope"></i><strong class="text-white"><a href="mailto:mizna.azeeez@gmail.com"> mizna.azeeez@gmail.com</a></strong></p>
+                                <p><i class="fa-brands fa-github"></i><a href="https://github.com/miznaazeez"> https://github.com/miznaazeez</a></p>
+                                <p><i class="fa-brands fa-linkedin"></i> <a href="https://www.linkedin.com/in/mizna-azeez-9724592b2?utm_source=share_via&utm_content=profile&utm_medium=member_android">linkedin.com/in/mizna-azeez-9724592b2</a></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- footer -->
+         <footer>
+            <div class="container">
+                <p> © <span id="year"></span> Mizna Azeez • Built with HTML, CSS & JS • Designed for clarity</p>
+            </div>
+         </footer>
+
+
+         <!-- theme -->
+        <script>const themeBtn = document.getElementById('themeToggle');
+themeBtn.addEventListener('click', () => {
+  const isDark = document.body.dataset.theme === 'dark';
+  document.body.dataset.theme = isDark ? 'light' : 'dark';
+  themeBtn.textContent = isDark ? 'Light' : 'Dark';
+});
+</script>
+
+    <!-- aos -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js" ></script>
+<script>   
+    window.addEventListener('load', function() {   // Init only after everything loads 
+
+    AOS.init({
+        duration: 600,   // animation speed
+        once: true,      // animate only once (recommended)
+        offset: 120,    // start a bit earlier
+        easing: "ease-in-out"
+    });
+});
+</script>
+
+     <!-- // Only particles — nothing else -->
+<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js" defer></script>
+      
+<script>
+   window.addEventListener("load", function() {
+      particlesJS("particles-js", {
+        particles: {
+          number: { value: 60 },
+          color: { value: "#ffffff" },
+          shape: { type: "circle" },
+          opacity: { value: 0.5 },
+          size: { value: 3 },
+          line_linked: {
+            enable: true,
+            distance: 150,
+            color: "#ffffff",
+            opacity: 0.6,
+            width: 1
+          },
+          move: {
+            enable: true,
+            speed: 4,
+          }
+        },
+        interactivity: {
+          detect_on: "canvas",
+          events: {
+            onhover: { enable: true, mode: "push" },
+            onclick: { enable: true, mode: "push" },
+            resize: true
+          }
+        },
+        retina_detect: true
+      });
+    });
+
+    // for updated year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    </script>
+</body>
+</html>
