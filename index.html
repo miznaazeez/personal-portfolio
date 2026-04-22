@@ -218,7 +218,7 @@
         /* Layout & Cards */
        section {
     padding: 120px 20px;              /* keep vertical padding, add horizontal for nicer card feel */
-    margin: 40px ;               /* space BETWEEN sections */
+    margin: 20px ;               /* space BETWEEN sections */
     margin-bottom: 100px;
     padding-top: 100px ;
     padding-bottom: 100px ;
@@ -231,6 +231,13 @@
 /* Optional: make it glassier */
 section {
     backdrop-filter: blur(6px);
+}
+
+@media (max-width: 768px) {
+    section {
+        margin: 10px;
+        padding: 80px 12px;
+    }
 }
 #skills .card-title {
     color: #ffffff !important;
@@ -247,8 +254,11 @@ section {
             color: var(--muted);
         }
         .card-body {
-    color: white !important;
-}
+        color: white !important;
+        }
+        body {
+        padding-top: 70px;
+        }
 
         .card-title {
             color: #ffffff;
@@ -542,7 +552,7 @@ section {
                         <div class="card-body">
                             <h5 class="card-title">Portfolio Website</h5>
                             <p class="card-text">A personal portfolio website showcasing projects and enabling resume download, developed using Bootstrap and custom CSS.</p>
-                            <a href="#" class="btn btn-outline-light btn-sm">View Project</a>
+                            <a href="https://miznaazeez.github.io/personal-portfolio/" class="btn btn-outline-light btn-sm">View Project</a>
                         </div>
                     </div>
                 </div>
@@ -632,8 +642,7 @@ themeBtn.addEventListener('click', () => {
 });
 </script>
 
-     <!-- // Only particles — nothing else -->
-<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js" defer></script>
+
       
 <script>
    window.addEventListener("load", function() {
@@ -672,5 +681,7 @@ themeBtn.addEventListener('click', () => {
     document.getElementById('year').textContent = new Date().getFullYear();
 
     </script>
+         <!-- // Only particles — nothing else -->
+<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js" defer></script>
 </body>
 </html>
